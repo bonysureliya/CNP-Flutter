@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent for notifications that arrive without a colour (the backend sets one per priority). -->
+    <color name="notification_accent">#2563EB</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705196518917",
+    "project_id": "home-notifier-96952",
+    "storage_bucket": "home-notifier-96952.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705196518917:android:637f4ad71f90c858e1b66c",
+        "android_client_info": {
+          "package_name": "com.yourcompany.homenotifier"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1T9xmu0RNI8zrBnV18a31BjXqpaFsfVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
