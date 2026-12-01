@@ -1,4 +1,4 @@
-# Home Notifier (Flutter)
+# HNDL Home (Flutter)
 
 Homeowner app for the Crestron Notification Pusher: sign in, receive push notifications from Crestron Home,
 browse notification history.

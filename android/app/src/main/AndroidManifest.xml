@@ -2,7 +2,7 @@
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <application
-        android:label="Home Notifier"
+        android:label="HNDL Home"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

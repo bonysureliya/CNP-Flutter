@@ -16,5 +16,5 @@ abstract final class AppConfig {
   /// Phone number for "Call integrator" on the critical alert screen. Leave empty to hide the button.
   static const supportPhone = String.fromEnvironment('SUPPORT_PHONE', defaultValue: '');
 
-  static const appName = 'Home Notifier';
+  static const appName = 'HNDL Home';
 }
